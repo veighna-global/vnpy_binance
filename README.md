@@ -34,7 +34,7 @@ Also, users can install ``vnpy_binance`` using the source code. Clone the reposi
 ```
 git clone https://github.com/veighna-global/vnpy_binance.git && cd vnpy_binance
 
-python setup.py install
+python -m pip install .
 ```
 
 ## A Simple Example
